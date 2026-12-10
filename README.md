@@ -22,4 +22,4 @@ Status as of **December 9, 2026**. The installed setup pairs the **Global 9.1 Am
 
 ## Repository contents
 
-The [custom server source archive](honkai-impact-3rd-r040-custom-source.zip) contains 39 C# files from r040 covering Supply, shops, Foundry, Mirage, Memorial Arena, Superstring, and team presets. [Source notes](SOURCE.md) document the baseline and verification. The full upstream server tree, game client, game assets, runtime binaries, saves, and credentials are separate from this archive.
+The [reviewed custom source backup](honkai-impact-3rd-r040-reviewed-source.zip) includes 1 additional local file, 38 changes to existing files, and the reviewed resource-cache portions of DispatchController. See the [source coverage and restore instructions](SOURCE-COVERAGE.md). The matching upstream baseline, game files, saves, credentials, and client patches are kept separately.
