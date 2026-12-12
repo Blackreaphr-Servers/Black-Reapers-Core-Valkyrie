@@ -1,25 +1,37 @@
-# Honkai Impact 3rd private server
+# Honkai Impact 3rd | Global 9.1 Americas
 
-**Global 9.1 Americas · Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)**
+**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Connection help](#connection-help) · [Test results](#test-results)
 
-## Start here
+Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
-Choose **one** server download. If your game already passed the three routing checks, keep those files.
+## Downloads
 
-| I need to… | Download | What to do |
-| --- | --- | --- |
-| Start from scratch | [Full Windows server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip) · 215 MiB | Extract to a new folder. Run **Start server.cmd**. |
-| Fix Connection Failure on the original r067 server | [Repair r067](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-repair.zip) · 135 KiB | Close the game and stop the server with Enter. Extract the repair beside **Start server.cmd** and run **Repair r067.cmd**. Open **r067-fixed** and run **Start server.cmd** there. |
+| Choose one server download | When to use it |
+| --- | --- |
+| **[Download the full server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip)** · 215 MiB | First install, missing files or a modified server folder. |
+| **[Repair the original r067 server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
 
-> **Keep your old folder for your saves.** Both options create a fresh database and a local certificate. The repair needs 1.5 GB free and leaves your old server intact. If files are missing, changed or would be replaced, use the full download in a new folder.
+> **Keep your old folder for your saves.** Both options create a new database and local certificate. Neither imports existing progress. The source ZIPs above are developer archives.
 
-Wait for **r067 fix 1** to report ready on loopback. Leave that window open, then launch your compatible private client on the same PC. Press Enter in the server window to stop it.
+### First install
+
+Extract the **full server** ZIP to a new folder. Double-click **Start server.cmd** there.
+
+### Repair an existing r067 installation
+
+1. Close the game. Press Enter in the old server window and wait for it to close.
+2. Extract the **repair** ZIP in the original server folder. You should see **Repair r067.cmd** beside **Start server.cmd**. If prompted to replace files, cancel and use the full server in a new folder.
+3. Run **Repair r067.cmd**. Wait for the green confirmation, then open **r067-fixed** and double-click **Start server.cmd** inside it. Use this new folder for future launches.
+
+### Connect
+
+Wait until the server window says **r067 fix 1** is running on loopback. Leave it open and launch the compatible private client on the same PC. Press Enter in the server window when you want to shut it down.
 
 ## Client setup
 
 [Download the client routing kit](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/honkai-impact-3rd-global-9.1-r067-client-mods.zip) · 357 KiB · unchanged from r067
 
-Use this only if you need to prepare the three routing files. The kit checks data from the **HoYoPlay Global 9.1** build. It requires Python 3.10 or newer with the Windows `py` launcher and a separate compatible private client. Steam compatibility is unverified. The downloads do not include the game, a private runtime or certificate trust setup. Routing files alone cannot convert a stock installation.
+Skip this download if all three routing files already match. The kit checks data from the **HoYoPlay Global 9.1** build. It requires Python 3.10 or newer with the Windows `py` launcher and a separate compatible private client. Steam compatibility is unverified. The downloads do not include the game, a private runtime or certificate trust setup. Routing files alone cannot convert a stock installation.
 
 <details>
 <summary>Prepare and verify the three routing files</summary>
@@ -38,30 +50,38 @@ Open **Start guides.cmd** and wait for `ready`. In an isolated game profile that
 
 The helper allows only specific public guide, team recommendation and video hosts. These features use the internet and the providers can see your connection. Other HTTPS sites through this proxy will fail. Close the game, restore the profile's previous proxy settings and press Ctrl+C in the helper window when done.
 
-The three files were reconstructed and matched the tested private resources byte for byte. The Guide helper passed offline tests. End-to-end login on a new installation remains unverified. Share only the original ZIP.
+The optional Guide helper passed 18 offline checks. You can leave it closed when testing the server connection.
 
 </details>
 
-## If the game shows Connection Failure
+## Connection help
 
-| Last line in the server window | What to check |
+| What you see | What to check |
 | --- | --- |
+| `Wrong client version or modified resource` during routing | Check the selected folder and game source. A Steam copy failed the file check even though it displayed the same version number as HoYoPlay. |
 | No request after startup | Confirm that the fixed server is running on the same PC and that you launched the intended private copy. |
 | `200 GET /query_dispatch` only | Check that the window says **r067 fix 1**. The original r067 ZIP could return HTTP 200 with missing version data. |
 | `200 GET /query_gateway` | The game reached the next step. Record the next failing path and status before changing anything else. |
 
 When reporting a problem, include the game error, client version and last HTTP status and path. Leave out everything after `?`, account details and tokens. Share only the original download ZIPs. Extracted folders can contain private data.
 
-## What works
+## Test results
 
-**Fix 1** restores Global 9.1 dispatch data, the Americas region and PC resource information. The fresh ZIP and repaired server returned readable dispatch and gateway replies in local tests. The repaired copy also passed a restart. **Login on a new PC is still unverified.** Some game resources require internet access.
+| Test | Result |
+| --- | --- |
+| Original r067 download | Reproduced the faulty dispatch reply and missing gateway data even though both requests returned HTTP 200. |
+| Fix 1 full download and repaired copy | Both returned readable dispatch and gateway replies with the Americas region, all 19 expected extension fields and the PC resource manifests. Health, SDK and news requests passed. Both servers shut down cleanly. |
+| Repaired copy after restart | Passed the same checks again. A second repair stopped safely when **r067-fixed** already existed. |
+| Playing on another PC | **Sign-in with a fresh installation remains unverified.** The server checks do not establish a successful game login. Some resources require internet access. |
 
-Earlier tests on an existing private profile reached Home, opened Toy House, checked shops and Supply, and verified several reward and save flows. A fresh server starts without that test roster or progress.
+### Earlier gameplay tests
+
+An existing private profile reached Home, opened Toy House, and completed shop, Supply and reward checks. That profile and its roster are separate from the fresh downloads.
 
 <details>
 <summary>Gameplay results and earlier server checks</summary>
 
-## What changed since r040
+#### Original r067 gameplay checks
 
 | Area | Verified result |
 | --- | --- |
@@ -71,9 +91,9 @@ Earlier tests on an existing private profile reached Home, opened Toy House, che
 | Stores and Supply | Daily, Activity, Basic Currency and Event shops opened in the regular client. Memory Lane displayed all ten reward slots and the free first draw. Copied tests checked two outfit draws and an Armament ten-pull at 2,800 Crystals. |
 | Stamina and rewards | The regular replenishment timer counted down. On a copy, consuming a potion refreshed the open panel. Isolated checks covered clock boundaries, stale-session rewards and duplicate claims. |
 
-The r067 assembly passed 101 isolated checks and three copied-profile restarts. The original server ZIP separately passed a fresh database startup, four SDK requests, the Home notice page, a banner request and a clean shutdown. No external payment service or personal account is supplied.
+The r067 assembly passed 101 isolated checks and three copied-profile restarts. The original release tests covered database startup, SDK requests, notices and shutdown. They missed the dispatch and gateway bug. The Fix 1 tests above cover those replies. No external payment service or personal account is supplied.
 
-## Earlier gameplay checks
+#### Earlier versions and saved profiles
 
 | Area | Verified behavior |
 | --- | --- |
@@ -98,7 +118,7 @@ The r067 assembly passed 101 isolated checks and three copied-profile restarts. 
 
 ## Developer files and integrity
 
-Use the downloads at the top for installation. The ZIPs in the file list and GitHub’s automatic **Source code** downloads are for development and archival use.
+Fix 1 changes the server configuration and startup checks. The r067 source snapshot predates this packaging fix. Use the [release files](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1) for installation.
 
 <details>
 <summary>Reviewed source and coverage</summary>
