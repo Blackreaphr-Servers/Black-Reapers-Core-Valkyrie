@@ -11,6 +11,23 @@ Download **honkai-impact-3rd-r067-portable-server-windows-x64.zip** from [Releas
 
 The first launch creates a local database and certificate. Keep existing saves separate. The matching client and certificate trust require separate setup. A fresh server starts without the roster or progress used for gameplay testing.
 
+## Install the Honkai client modifications
+
+Download [honkai-impact-3rd-global-9.1-r067-client-mods.zip](../../releases/download/r067-2026-12-11/honkai-impact-3rd-global-9.1-r067-client-mods.zip). Use it with a separate Windows x64 Global 9.1 Americas private client and the r067 server. You need Python 3.10 or newer with the Windows `py` launcher. This pack provides local dispatch and SDK routing plus the optional Guide helper. It requires a compatible private runtime. It cannot turn a stock retail installation into a private client. It includes no game executable, native runtime patch, certificate, credentials or saves.
+
+1. Close the game. Back up the private client. Keep your regular online installation separate. Extract the entire client ZIP to a new writable folder outside both installations.
+2. Open **Prepare routing.cmd** and enter the path to your private folder containing `BH3.exe`. The tool checks the three input versions and creates **Prepared files** beside the tool. It leaves your game untouched. If all three files already match, skip step 3. If a check fails, stop and check the version.
+3. After the **Ready** message, merge **Prepared files\BH3_Data** into **BH3_Data** in your backed-up private copy. Replace only the corresponding files produced by the tool. They are `sharedassets0.assets`, `resources.assets` and `StreamingAssets/MiHoYoSDKRes/PC/mihoyo_sdk_res`. Run **Prepare routing.cmd** again against that copy to confirm all three match.
+4. Start **Start server.cmd** from the separate r067 download on the same PC. Use your existing private launcher and isolated local profile once services are ready. Any local certificate trust required by your setup remains separate. Use local test data only. To roll back, close the game and put back the three files from your backup.
+
+### Optional character guides and videos
+
+Open **Start guides.cmd** and wait for `ready`. In an isolated game profile that supports an HTTPS proxy, use the HTTP proxy `127.0.0.1:18081` for HTTPS connections. Exclude `localhost`, `127.0.0.1`, `[::1]` and local addresses. Save the previous values first. Leave your everyday Windows profile unchanged. If you cannot isolate these settings, skip this option.
+
+The helper allows only specific public guide, team recommendation and video hosts. These features use the internet and the providers can see your connection. Other HTTPS sites through this proxy will fail. Close the game, restore the profile's previous proxy settings and press Ctrl+C in the helper window when done.
+
+The three files were reconstructed and matched the tested private resources byte for byte. The Guide helper passed offline tests. End-to-end login on a new installation remains unverified. Share only the original ZIP.
+
 ## What changed since r040
 
 | Area | Verified result |
@@ -45,5 +62,8 @@ The r067 assembly passed 101 isolated checks and three copied-profile restarts. 
 
 The [r067 reviewed source](honkai-impact-3rd-r067-reviewed-source.zip) covers 159 C# files, including a partial dispatch change. See [coverage and reconstruction](SOURCE-COVERAGE.md) for the pinned baseline and exclusions. The older [r040 snapshot](honkai-impact-3rd-r040-reviewed-source.zip) remains available.
 
-Portable ZIP SHA-256  
+Server ZIP SHA-256  
 `e83c60f6d3a2572fa6c59226ec10b29d06fce036acf9c2249220dea3df608cee`
+
+Client mods ZIP SHA-256  
+`025fe5a0fb10cc9544e641cd4f0c35792b13920a06d25bbdd42b65853cb84438`
