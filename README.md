@@ -1,6 +1,6 @@
 # Honkai Impact 3rd | Global 9.1 Americas
 
-**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Connection help](#connection-help) · [Test results](#test-results)
+**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
@@ -12,6 +12,8 @@ Fix 1 restores the data missing from the original r067 server. If you see **Conn
 | **[Repair the original r067 server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
 
 > **Keep your old folder for your saves.** Both options create a new database and local certificate. Neither imports existing progress. The source ZIPs above are developer archives.
+
+Already running Fix 1? See [optional offline mode](#optional-offline-mode) for **error 10030** during the settings update.
 
 ### First install
 
@@ -54,6 +56,20 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 
 </details>
 
+## Optional offline mode
+
+**[Download the offline add-on](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
+
+The normal server still uses online resources. The add-on saves a checked copy locally and serves it on the same PC. First confirm that you can reach Home with your **local private account**. Never use your real HoYoverse login here.
+
+1. Close the game and stop the server with Enter. **Back up the stopped server folder.** Both launchers use the same local account, certificate and save. For separate progress, install in a copy.
+2. Extract the ZIP beside the working **Start server.cmd**. If you used the repair, extract inside **r067-fixed**. Cancel if asked to overwrite files.
+3. Run **Prepare offline.cmd** once. Allow 1 GB of free space. Choose **D** while online to download about 508 MiB from the official Global resource host, or **L** to import a matching local `glb_9.1.0` folder. Wait for **934/934**. Use **V** to verify without downloading.
+4. Disconnect if desired. Run **Start offline.cmd** and wait for the loopback message. Open the same private client. Keep the online Guide helper closed.
+5. Close the game before pressing Enter to stop the server. Use **Start server.cmd** next time to return to normal mode. Run only one server at a time.
+
+The add-on contains file checks and server code. It includes no cached game files, private settings or saves. Keep your prepared folder private. Future changes on the download host may require a newer index.
+
 ## Connection help
 
 | What you see | What to check |
@@ -61,6 +77,9 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 | `Wrong client version or modified resource` during routing | Check the selected folder and game source. A Steam copy failed the file check even though it displayed the same version number as HoYoPlay. |
 | No request after startup | Confirm that the fixed server is running on the same PC and that you launched the intended private copy. |
 | `200 GET /query_dispatch` only | Check that the window says **r067 fix 1**. The original r067 ZIP could return HTTP 200 with missing version data. |
+| Error **10030** while offline after `/query_gateway` | Use the [offline add-on](#optional-offline-mode) and verify the cache. The normal Fix 1 launcher still checks resources online. |
+| Login fails after the resource check | Confirm the same private client can sign in with your original server configuration. A newly generated configuration failed with the test client. Replacing the three routing files again will not restore your login settings. |
+| `404` under `/Cache/` | Run preparation again. If a file remains absent or differs, keep your backup and report only the failing path. Offline mode never downloads missing files during play. |
 | `200 GET /query_gateway` | The game reached the next step. Record the next failing path and status before changing anything else. |
 
 When reporting a problem, include the game error, client version and last HTTP status and path. Leave out everything after `?`, account details and tokens. Share only the original download ZIPs. Extracted folders can contain private data.
@@ -72,7 +91,9 @@ When reporting a problem, include the game error, client version and last HTTP s
 | Original r067 download | Reproduced the faulty dispatch reply and missing gateway data even though both requests returned HTTP 200. |
 | Fix 1 full download and repaired copy | Both returned readable dispatch and gateway replies with the Americas region, all 19 expected extension fields and the PC resource manifests. Health, SDK and news requests passed. Both servers shut down cleanly. |
 | Repaired copy after restart | Passed the same checks again. A second repair stopped safely when **r067-fixed** already existed. |
-| Playing on another PC | **Sign-in with a fresh installation remains unverified.** The server checks do not establish a successful game login. Some resources require internet access. |
+| Offline add-on | One-time setup from an empty cache verified all 934 files. The packaged add-on served all 934 with matching hashes and passed a restart. Missing files returned 404 locally. |
+| In-game offline check | With client internet access blocked, the offline server module reached Home and Memorial Arena training on a copied save with matching local login settings. Combat registered damage. The PC itself stayed connected. Stage completion and reward persistence were not tested. |
+| Playing on another PC | **Sign-in with a fresh installation remains unverified.** The server checks do not establish a successful game login. Online guides and the initial download still require internet. |
 
 ### Earlier gameplay tests
 
@@ -112,7 +133,7 @@ The r067 assembly passed 101 isolated checks and three copied-profile restarts. 
 - Toy House entry and movement leave ticket earnings, event completion and BP credit to verify. The full premium BP catalog and some shop selectors and coupons are still incomplete.
 - Full Elysian Realm runs, normal story progression, tutorial progression, Mirage Quick LITE and complete native Arena and Superstring settlement still need testing.
 - Local Supply uses published overall rates. Retail per-pull weights and soft pity remain unknown. The Memory Lane schedule is a local reconstruction.
-- Client sign-in against the fresh ZIP, a new PC, other regions, co-op and playing without any external networking remain unverified.
+- Fresh login on a new PC, other regions, co-op and complete offline coverage across stages and languages remain unverified.
 
 </details>
 
@@ -128,12 +149,13 @@ The [r067 reviewed source](honkai-impact-3rd-r067-reviewed-source.zip) covers 15
 </details>
 
 <details>
-<summary>SHA-256 checksums for the three release files</summary>
+<summary>SHA-256 checksums for the four release files</summary>
 
 ```text
 a52920ad9c8f0fba130a375053dd9fb9ea265c3d1c945f558d679f6be7e5e0bb  Honkai-r067-fix1-Windows-x64.zip
 123fcc0b8f5969de15c7e58d28bbf3b42d156b45193249131d798a8896e88bf8  Honkai-r067-repair.zip
 025fe5a0fb10cc9544e641cd4f0c35792b13920a06d25bbdd42b65853cb84438  honkai-impact-3rd-global-9.1-r067-client-mods.zip
+a4378151ce037409f9e67f874e116bfdad3af983ef60b04e96c34ba4df33d989  Honkai-r067-Fix1-Offline-Addon.zip
 ```
 
 </details>
