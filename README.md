@@ -1,8 +1,29 @@
 # Honkai Impact 3rd private server
 
-Status as of **December 9, 2026**. The installed setup pairs the **Global 9.1 Americas Windows client** with local runtime **r040**, based on PemukulPaku, and a local MongoDB save. The normal Windows shortcut starts the stack and reuses the local login. The December 9 shortcut check reached the local login handshake.
+**Global 9.1 Americas · Windows x64 · r067**  
+Updated December 11, 2026
 
-## What works
+The latest update fixes missing sign-in responses, restores local notices and improves reward persistence. Business Master now opens the Toy House arcade.
+
+## Start a fresh server
+
+Download **honkai-impact-3rd-r067-portable-server-windows-x64.zip** from [Releases](../../releases). Extract the whole ZIP to a new folder, double-click **Start server.cmd** and wait for the local services to report ready. Press Enter in that window to shut them down.
+
+The first launch creates a local database and certificate. Keep existing saves separate. The matching client and certificate trust require separate setup. A fresh server starts without the roster or progress used for gameplay testing.
+
+## What changed since r040
+
+| Area | Verified result |
+| --- | --- |
+| Sign-in and Home | The regular r067 client reached Home. The server answered all 103 observed calls across 60 request types. The four SDK routes returned HTTP 200. The final check logged no unhandled requests or client exceptions. |
+| Missions and Battle Pass | The BP Missions panel opened on first visit. Business Master opened Toy House and A Song for Every Dream Found opened the story recap. A Vanguard level 1 reward persisted exactly once across a copied-save restart. |
+| Toy House | The regular game saved arcade entry, accepted movement and processed three board updates. Three separate copied starts reached the arcade without replaying the completed introduction. |
+| Stores and Supply | Daily, Activity, Basic Currency and Event shops opened in the regular client. Memory Lane displayed all ten reward slots and the free first draw. Copied tests checked two outfit draws and an Armament ten-pull at 2,800 Crystals. |
+| Stamina and rewards | The regular replenishment timer counted down. On a copy, consuming a potion refreshed the open panel. Isolated checks covered clock boundaries, stale-session rewards and duplicate claims. |
+
+The r067 assembly passed 101 isolated checks and three copied-profile restarts. The extracted server-only ZIP separately passed a fresh database startup, four SDK requests, the Home notice page, a banner request and a clean shutdown. No external payment service or personal account is supplied.
+
+## Earlier gameplay checks
 
 | Area | Verified behavior |
 | --- | --- |
@@ -13,13 +34,16 @@ Status as of **December 9, 2026**. The installed setup pairs the **Global 9.1 Am
 | Shops and Foundry | A copied save completed a native stigmata craft and test purchases in the core shops. Mirage, Dorm, Elysian, War Treasury, Armada, Asterite, Exchange, Logistics, Honey-Sweet and free Reserve Works have specific supported stock or flows. Reserve Works opens from Activity Shop. |
 | Supply | The four dated Global 9.1 panels show matching artwork, and Equipment B shows Sea-Cleansing Floret and Aristophanes. r040 passed 78 isolated checks covering local draws, guarantee-inclusive rate targets, pity and rotation behavior, and rejection of stale-banner requests without charging. The native client showed the countdown and guarantee rules. |
 
-## Gaps and unverified behavior
+## Limits and next checks
 
-- Elysian Realm testing stopped at the intro trial. Full randomized runs, later-floor combat, results, and resuming a run remain unverified. The baseline pre-marks story stages, so ordinary story progression has no end-to-end verification.
-- Supply weights are calibrated to published guarantee-inclusive rates. Retail per-pull odds and soft pity remain unknown. No live r040 pulls were made. The December 24 Americas cutoff is an estimate, and future banners need version-matched catalog entries.
-- Native end-to-end confirmation remains open for Superstring trophy settlement, Memorial Arena payouts, tutorial lesson progression, and Mirage Quick LITE. Some event shop selectors and coupons, the native Battle Pass season, and the premium Battle Pass catalog remain outside current coverage.
-- Other versions and regions, co-op, and playing with all external networking disabled remain unverified.
+- Toy House entry and movement leave ticket earnings, event completion and BP credit to verify. The full premium BP catalog and some shop selectors and coupons are still incomplete.
+- Full Elysian Realm runs, normal story progression, tutorial progression, Mirage Quick LITE and complete native Arena and Superstring settlement still need testing.
+- Local Supply uses published overall rates. Retail per-pull weights and soft pity remain unknown. The Memory Lane schedule is a local reconstruction.
+- Client sign-in against the fresh ZIP, a new PC, other regions, co-op and playing without any external networking remain unverified.
 
-## Repository contents
+## Source and integrity
 
-The [reviewed custom source backup](honkai-impact-3rd-r040-reviewed-source.zip) includes 1 additional local file, 38 changes to existing files, and the reviewed resource-cache portions of DispatchController. See the [source coverage and restore instructions](SOURCE-COVERAGE.md). The matching upstream baseline, game files, saves, credentials, and client patches are kept separately.
+The [r067 reviewed source](honkai-impact-3rd-r067-reviewed-source.zip) covers 159 C# files, including a partial dispatch change. See [coverage and reconstruction](SOURCE-COVERAGE.md) for the pinned baseline and exclusions. The older [r040 snapshot](honkai-impact-3rd-r040-reviewed-source.zip) remains available.
+
+Portable ZIP SHA-256  
+`e83c60f6d3a2572fa6c59226ec10b29d06fce036acf9c2249220dea3df608cee`

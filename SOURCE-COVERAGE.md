@@ -1,14 +1,15 @@
-# Reviewed custom server source
+# Reviewed server source for Global 9.1 r067
 
-The server revision is Global 9.1 Americas r040. The baseline is the [Global 9.1 PemukulPaku fork](https://git.ely.my.id/Tenshi/PemukulPaku) at commit 97dc6f6b61eaa868a09a67bff6acfb019c815f43.
+The archive covers 159 C# files. It includes the local SDK notice responses, startup data, Home menus, shops, Supply, stamina items, reward persistence, mission handling and Toy House work. The source audit compared local changes with the three r067 symbol files before packaging. All selected edits were replayed against the pinned baseline.
 
-This expanded backup includes the initial 39 C# files plus 1 additional local file, 38 changes to existing files, and the reviewed resource-cache portions of DispatchController. It preserves the custom integration for Supply, Mirage, Memorial Arena, Superstring, shops, Foundry, team presets and saved currency transactions. Source files were matched to r040's portable PDB hashes before selection. The DispatchController changes intentionally omit gateway diagnostics. The standalone server requires the separately retained baseline, compatible local game tables and excluded account controls.
+## Reconstruct the reviewed files
 
-## Source layout
+1. Start with the [Global 9.1 PemukulPaku fork](https://git.ely.my.id/Tenshi/PemukulPaku) at commit 97dc6f6b61eaa868a09a67bff6acfb019c815f43.
+2. Extract the r067 reviewed source ZIP into a separate folder.
+3. From that folder run `py -3 replay_reviewed_source.py BASELINE NEW-DIRECTORY` with the paths to the clean checkout and a new output directory outside it.
 
-- custom-src contains local source files that can be read directly.
-- source-edits.json contains our literal changes and positions in the pinned baseline. Substantive lines reused from the baseline are represented by file and line references.
-- excluded-source.json lists the scoped changes kept separate.
-- SHA256SUMS records the archive's source and metadata checksums.
+The script checks baseline and output hashes. It combines 57 standalone files under `custom-src` with 102 sets of edits or line references in `source-edits.json`. `SHA256SUMS` covers the archive contents.
 
-To reconstruct the reviewed files, unpack the archive and run `py -3 replay_reviewed_source.py BASELINE NEW-DIRECTORY` with the matching local baseline checkout. The script verifies baseline hashes and writes a new directory containing only the reconstructed files. Keep the baseline and the local runtime dependencies separately for a full build.
+## Boundaries
+
+The output is a partial source backup. Building a full server still requires upstream code, matching data tables, protocol definitions and the omitted integrations. The archive leaves out account controls, session diagnostics, private settings, client files and save data. The exclusion list identifies omitted files and the partial dispatch changes. Use the portable server release for a fresh Windows backend.
