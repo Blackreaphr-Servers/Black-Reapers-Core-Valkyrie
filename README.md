@@ -1,6 +1,6 @@
 # Honkai Impact 3rd | Global 9.1 Americas
 
-**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
+**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
@@ -13,7 +13,7 @@ Fix 1 restores the data missing from the original r067 server. If you see **Conn
 
 > **Keep your old folder for your saves.** Both options create a new database and local certificate. Neither imports existing progress. The source ZIPs above are developer archives.
 
-Already running Fix 1? See [optional offline mode](#optional-offline-mode) for **error 10030** during the settings update.
+Already running Fix 1? For an RSA error during sign-in, try the [optional local profile](#optional-local-profile) with a separate save. See [optional offline mode](#optional-offline-mode) for **error 10030** during the settings update.
 
 ### First install
 
@@ -56,17 +56,30 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 
 </details>
 
+## Optional local profile
+
+**[Download the local profile add-on](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-Fix1-Local-Profile.zip)** · 125 KiB · test build for r067 Fix 1
+
+If sign-in stops at `RSA.Decrypt` in `AppLoginByPassword`, you can try a **new, separate save** on a trusted single-user PC. This mode leaves your regular save in place. It cannot import an existing account. Server tests passed, including a restart into offline mode. **In-game sign-in with this add-on is still unverified.**
+
+1. Close the game, stop the regular server with Enter and back up the folder. Extract the ZIP beside **Start server.cmd**. After a repair, use **r067-fixed**. Cancel if asked to replace files.
+2. Run **Start local profile.cmd**. Wait for “Local profile is ready on loopback.” Open your compatible private Global 9.1 Americas client on the same PC.
+3. If prompted, use made-up text in both login fields. **Never enter real HoYoverse credentials.** Click **Start game**. Switch to the **server window**. If you just requested sign-in, type the six digits displayed there and press Enter within 18 seconds. If it expires, retry from the game. Keep the code private.
+4. Close the game, then type **Q** in the server window and press Enter. Keep **local-profile/data** private and backed up.
+
+For offline use, follow the preparation steps below. After **934/934**, run **Start local profile offline.cmd** to keep this new save. Both local profile launchers use **Q** then Enter to stop. Only run one server at a time.
+
 ## Optional offline mode
 
 **[Download the offline add-on](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
 
 The normal server still uses online resources. The add-on saves a checked copy locally and serves it on the same PC. First confirm that you can reach Home with your **local private account**. Never use your real HoYoverse login here.
 
-1. Close the game and stop the server with Enter. **Back up the stopped server folder.** Both launchers use the same local account, certificate and save. For separate progress, install in a copy.
+1. Close the game and stop the server. Use Enter for regular mode or Q then Enter for a local profile. **Back up the stopped server folder.**
 2. Extract the ZIP beside the working **Start server.cmd**. If you used the repair, extract inside **r067-fixed**. Cancel if asked to overwrite files.
 3. Run **Prepare offline.cmd** once. Allow 1 GB of free space. Choose **D** while online to download about 508 MiB from the official Global resource host, or **L** to import a matching local `glb_9.1.0` folder. Wait for **934/934**. Use **V** to verify without downloading.
-4. Disconnect if desired. Run **Start offline.cmd** and wait for the loopback message. Open the same private client. Keep the online Guide helper closed.
-5. Close the game before pressing Enter to stop the server. Use **Start server.cmd** next time to return to normal mode. Run only one server at a time.
+4. Disconnect if desired. Run **Start offline.cmd** for the regular save or **Start local profile offline.cmd** for the separate profile. Wait for the loopback message. Open the same private client. Keep the online Guide helper closed.
+5. Close the game first. Stop the regular server with Enter or the local profile with Q then Enter. Reopen the matching launcher for your save. Run only one server at a time.
 
 The add-on contains file checks and server code. It includes no cached game files, private settings or saves. Keep your prepared folder private. Future changes on the download host may require a newer index.
 
@@ -78,6 +91,7 @@ The add-on contains file checks and server code. It includes no cached game file
 | No request after startup | Confirm that the fixed server is running on the same PC and that you launched the intended private copy. |
 | `200 GET /query_dispatch` only | Check that the window says **r067 fix 1**. The original r067 ZIP could return HTTP 200 with missing version data. |
 | Error **10030** while offline after `/query_gateway` | Use the [offline add-on](#optional-offline-mode) and verify the cache. The normal Fix 1 launcher still checks resources online. |
+| `RSA.Decrypt` in `AppLoginByPassword` | Try the [local profile](#optional-local-profile) if you want a fresh save. Keep your original installation for existing progress. |
 | Login fails after the resource check | Confirm the same private client can sign in with your original server configuration. A newly generated configuration failed with the test client. Replacing the three routing files again will not restore your login settings. |
 | `404` under `/Cache/` | Run preparation again. If a file remains absent or differs, keep your backup and report only the failing path. Offline mode never downloads missing files during play. |
 | `200 GET /query_gateway` | The game reached the next step. Record the next failing path and status before changing anything else. |
@@ -149,13 +163,14 @@ The [r067 reviewed source](honkai-impact-3rd-r067-reviewed-source.zip) covers 15
 </details>
 
 <details>
-<summary>SHA-256 checksums for the four release files</summary>
+<summary>SHA-256 checksums for the five release files</summary>
 
 ```text
 a52920ad9c8f0fba130a375053dd9fb9ea265c3d1c945f558d679f6be7e5e0bb  Honkai-r067-fix1-Windows-x64.zip
 123fcc0b8f5969de15c7e58d28bbf3b42d156b45193249131d798a8896e88bf8  Honkai-r067-repair.zip
 025fe5a0fb10cc9544e641cd4f0c35792b13920a06d25bbdd42b65853cb84438  honkai-impact-3rd-global-9.1-r067-client-mods.zip
 a4378151ce037409f9e67f874e116bfdad3af983ef60b04e96c34ba4df33d989  Honkai-r067-Fix1-Offline-Addon.zip
+190d33b0af46052ec70ff3e1165a7eb874f01b5e6dd265c50025922068a8d812  Honkai-r067-Fix1-Local-Profile.zip
 ```
 
 </details>
