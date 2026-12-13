@@ -2,7 +2,33 @@
 
 Unofficial local server for Honkai Impact 3rd · Global 9.1 Americas
 
-**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
+**[Progression](#progression-edition) · Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
+
+## Progression edition
+
+**[Download Progression for Windows x64](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Black-Reapers-Core-Valkyrie-Progression-r067-Windows-x64.zip)** · 217 MiB · Separate save
+
+Start at **level 1 with Kiana** and earn your roster through play and Supply. This edition includes the r067 Fix 1 server. Close the old server, extract the full ZIP to a **new folder** and run **Start server.cmd**. When the server is ready, open your compatible Global 9.1 Americas private client on the same PC. Never use real account credentials.
+
+| Crystal grant | Reset at 09:00 UTC | Character pulls at 280 each |
+| --- | --- | ---: |
+| 280 | Every day | 1 |
+| 1,400 | Monday | 5 |
+| 2,800 | First of the month | 10 |
+
+Your first login credits **4,480 Crystals** for 16 pulls once Supply opens. Each grant pays once per current period. Missed periods do not accumulate. The featured banner follows the local schedule.
+
+**Story wins pay 3×** Captain EXP (300 before the cap), configured Coins, eligible Valkyrie EXP and supported direct material drops. New challenge stars pay triple Crystals once. Replays still pay win rewards and any missed stars. Chests retain their listed amounts. Random drops, other modes and separate mission claims are outside the boost.
+
+**Story coverage** · Simulated wins saved **34 distinct chapter finishes** for server IDs **1–30, 32, 34, 36 and 37**. Most tests started at the last stage with prerequisites met. IDs 31 and 33 share a stage owned by 30. IDs 40, 41 and 43 have partial data. Open-world and Part 2 progression remain incomplete. The included [chapter report](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/blob/main/chapter-coverage.csv) distinguishes menu entries, stage records and saved finishes. Server IDs can differ from chapter titles.
+
+**Testing** · Three live client launches reached the tutorial and closed cleanly with the same starter and balance. Server tests covered the Normal route into chapter 2, claim and restart protection, calendar resets and one- and ten-pull Supply. Both packaged library sets passed 1,459 checks each. Full client playthroughs, a fresh PC and the optional launcher end to end remain unverified.
+
+**Keep saves separate.** Back up the stopped folder. For an RSA login error, follow the included **LOCAL PROFILE.txt** for a second independent save. The repair and separate add-ons below are for regular Fix 1 only. The game client is separate and resources may need internet access.
+
+Progression ZIP SHA-256 `3215f3c569fc748c6bd69392c77ea3bb8c5d1312c9f9ba29a7b656571ea91478`
+
+## Regular edition
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 

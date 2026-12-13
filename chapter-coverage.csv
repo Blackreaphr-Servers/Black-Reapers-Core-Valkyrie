@@ -1,0 +1,55 @@
+﻿Server chapter ID,In chapter response,Site type,Normal rows,Hard rows,Supreme rows,Placeholder rows,Normal rows meeting static gates at level 88,All rows requiring level 99,Act records,Chest thresholds,Configured end stage,End stage owner,Finish saved in server test,Scope and limitations
+1,Yes,Standard,36,36,36,0,36,46,7,0,10115,1,Yes,Live tutorial entry. Normal route into chapter 2 verified with simulated wins.
+2,Yes,Standard,37,37,38,0,37,49,7,0,10218,2,Yes,Seeded finish only. Full route untested.
+3,Yes,Standard,38,38,38,0,38,47,7,0,10333,3,Yes,Seeded finish only. Full route untested.
+4,Yes,Standard,39,40,40,0,39,47,7,0,10434,4,Yes,Seeded finish only. Full route untested.
+5,Yes,Standard,24,8,8,0,24,4,4,0,10524,5,Yes,Seeded finish only. Full route untested.
+6,Yes,Standard,15,8,8,0,15,5,4,0,10615,6,Yes,Seeded finish only. Full route untested.
+7,Yes,Standard,7,4,3,0,7,3,2,0,10707,7,Yes,Seeded finish only. Full route untested.
+8,Yes,Standard,10,4,4,0,10,4,2,0,10810,8,Yes,Seeded finish only. Full route untested.
+9,Yes,Standard,22,10,10,0,22,16,5,0,10921,9,Yes,Seeded finish only. Full route untested.
+10,Yes,Standard,9,4,4,0,9,5,2,0,11009,10,Yes,Seeded finish only. Full route untested.
+11,Yes,Standard,9,4,4,0,9,8,2,0,11109,11,Yes,Seeded finish only. Full route untested.
+12,Yes,Standard,14,6,6,0,14,9,3,0,11214,12,Yes,Seeded finish only. Full route untested.
+13,Yes,Standard,33,9,9,0,33,13,7,0,11333,13,Yes,Seeded finish only. Full route untested.
+14,Yes,Standard,6,2,2,0,6,2,1,0,11406,14,Yes,Seeded finish only. Full route untested.
+15,Yes,Standard,24,8,8,0,24,15,6,0,11512,15,Yes,Seeded finish only. Full route untested.
+16,Yes,Standard,23,6,6,0,23,12,8,0,11615,16,Yes,Seeded finish only. Full route untested.
+17,Yes,Standard,29,6,6,0,29,10,7,0,11713,17,Yes,Seeded finish only. Full route untested.
+18,Yes,Standard,21,6,6,0,21,12,5,0,11813,18,Yes,Seeded finish only. Full route untested.
+19,Yes,Standard,25,0,0,0,25,0,5,0,11923,19,Yes,Seeded finish only. Full route untested.
+20,Yes,Standard,16,0,0,0,16,0,3,0,12014,20,Yes,Seeded finish only. Full route untested.
+21,Yes,Standard,12,0,0,0,12,0,3,0,12112,21,Yes,Seeded finish only. Full route untested.
+22,Yes,Standard,14,0,0,0,14,0,3,0,12214,22,Yes,Seeded finish only. Full route untested.
+23,Yes,Standard,13,0,0,0,13,0,3,0,12313,23,Yes,Seeded finish only. Full route untested.
+24,Yes,Standard,13,0,0,0,13,0,3,0,12413,24,Yes,Seeded finish only. Full route untested.
+25,Yes,Standard,7,0,0,0,7,0,2,0,12507,25,Yes,Seeded finish only. Full route untested.
+26,Yes,Standard,18,0,0,0,18,0,5,6,12615,26,Yes,Seeded finish only. Full route untested.
+27,Yes,Standard,13,0,0,0,13,0,4,0,12713,27,Yes,Seeded finish only. Full route untested.
+28,Yes,Standard,16,0,0,0,16,0,3,4,12816,28,Yes,Seeded finish only. Full route untested.
+29,Yes,Standard,9,0,0,0,9,0,2,0,12909,29,Yes,Seeded finish only. Full route untested.
+30,Yes,Open world,32,0,0,0,32,0,1,0,13005,30,Yes,Seeded finish only. Open world progression unverified.
+31,Yes,Open world,19,0,0,0,19,0,1,0,13101,30,No,Shared end belongs to 30. No independent clear.
+32,Yes,Standard,12,0,0,0,12,0,2,0,13612,32,Yes,Seeded finish only. Full route untested.
+33,Yes,Open world,2,0,0,0,2,0,1,0,13101,30,No,Shared end belongs to 30. No independent clear.
+34,Yes,Open world stage,31,0,0,0,31,0,6,8,13916,34,Yes,Seeded finish only. Open world progression unverified.
+35,No,,0,0,0,0,0,0,0,0,,,No,No distinct campaign stage group found.
+36,Yes,Open world stage,13,0,0,0,13,0,3,4,14014,36,Yes,Seeded finish only. Open world progression unverified.
+37,Yes,Open world stage,64,0,0,0,64,0,3,0,15014,37,Yes,Seeded finish only. Open world progression unverified.
+38,No,,0,0,0,0,0,0,0,0,,,No,No distinct campaign stage group found.
+39,No,,0,0,0,0,0,0,0,0,,,No,No distinct campaign stage group found.
+40,Yes,,104,0,0,0,104,0,0,0,,,No,Stage rows include chapter 41 scripts. No declared end.
+41,Yes,,0,0,0,0,0,0,0,0,,,No,Menu entry only. No independent stage set or end.
+42,No,,0,0,0,0,0,0,0,0,,,No,No distinct campaign stage group found.
+43,No,,7,6,0,0,7,0,0,0,,,No,Stage data only. No chapter menu entry or declared end.
+100,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+200,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+201,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+202,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+203,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+204,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+205,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+206,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+300,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+301,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
+302,No,,1,0,0,1,0,0,0,0,,,No,Placeholder. Special mode state is separate. No campaign payout.
