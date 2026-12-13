@@ -2,7 +2,38 @@
 
 Unofficial local server for Honkai Impact 3rd · Global 9.1 Americas
 
-**[Progression Fix 2](#progression-edition)** · [Regular r067 Fix 1](#regular-edition) · [Client setup](#client-setup) · [Release files](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)
+**Choose one edition for Windows x64**  
+[Regular with Elysian Realm](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Valkyrie-Regular-r067-Elysian-Realm-Windows-x64.zip) | [Progression Fix 2](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Valkyrie-Progression-r067-Fix2-Windows-x64.zip)
+
+Regular includes weekly Deep Sequence rewards. Progression Fix 2 keeps level 1 story progression, the Chapter 1-2 fix and triple story rewards. Both include matching offline tools. **Keep the two saves separate.** [Client setup](#client-setup) | [All release files](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)
+
+## Regular edition
+
+**[Download Regular with Elysian Realm for Windows x64](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Valkyrie-Regular-r067-Elysian-Realm-Windows-x64.zip)** · 217 MiB · Global 9.1 Americas
+
+**Deep Sequence now resets every Monday, including after December 28, 2026.** Claim your earned chests before 04:00 server time (09:00 UTC). The new week opens at 10:00 server time (15:00 UTC).
+
+- All three Realm campaign chapters show as complete. Deep Sequence has seven difficulties, corrected signet portals and a 30-point buff selection.
+- Eligible battlesuits you own start at Realm level 1, up to 68. Existing levels and the weekly key are preserved. Normal Captain requirements still apply. The package contains no player save.
+- Nine weekly chests unlock from 3,000 to 20,000 points. Earn **500 Crystals total by 18,000**, plus materials and a final emblem at 20,000. Each chest pays once per week.
+- The 9.1 client reuses three existing schedules. Older dates may appear inside the Realm after December 28. Scores and claims follow the actual week.
+
+### Install or upgrade Regular
+
+1. Finish any active run if possible. Close the game, stop the server and back up the entire old folder. Extract the ZIP into a **new folder**. Do not merge versions or install the old add-ons.
+2. For a new save, skip this step. To keep a **regular r067 Fix 1** save, copy only the matching folder below into the same empty location **before first launch**. Keep your old folder untouched. A run in progress defers Realm setup until you finish it and sign in again.
+3. Run one matching launcher and wait for the server to be ready. Open your compatible private client on the same PC. Use only local test credentials.
+
+| Regular login | Folder to copy while stopped | Normal launcher | Offline launcher |
+| --- | --- | --- | --- |
+| Standard | `data/mongodb` | `Start server.cmd` | `Start offline.cmd` |
+| Local profile | Entire `local-profile/data` including `profile.id` and `mongodb` | `Start local profile.cmd` | `Start local profile offline.cmd` |
+
+**Offline tools are included.** Run `Prepare offline.cmd` first. Choose **L** to import a matching `glb_9.1.0` cache or **D** to download while online. Choose **V** to verify 934/934. See `OFFLINE.txt` and `LOCAL PROFILE.txt` inside the ZIP.
+
+**Testing.** The local weekly update passed three game launches and exits on test, followed by three on stable. The test client paid 500 Crystals once and retained the claims after restart. The downloadable server adds per-profile setup. We verified its standard, offline and local-profile libraries with simulated 18-floor runs and checked resets for December 28, January 4 and January 11. Cache import and verification passed. A fresh-PC install and a complete in-game 18-floor clear remain untested.
+
+Regular Elysian Realm ZIP SHA-256 `f765df0705c64e2c6b9401a0c2e47e26455a52fb74133dca73a8c70a7cb40507`
 
 ## Progression edition
 
@@ -45,18 +76,18 @@ Your first login credits **4,480 Crystals** for 16 pulls once Supply opens. Each
 
 **Story coverage** · Simulated wins saved **34 distinct chapter finishes** for server IDs **1–30, 32, 34, 36 and 37**. Most tests started at the last stage with prerequisites met. IDs 31 and 33 share a stage owned by 30. IDs 40, 41 and 43 have partial data. Open-world and Part 2 progression remain incomplete. The included [chapter report](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/blob/main/chapter-coverage.csv) distinguishes menu entries, stage records and saved finishes. Server IDs can differ from chapter titles.
 
-## Regular edition
+## Previous regular build and repair
 
-**Regular r067 Fix 1 is unchanged.** The repair and separate add-ons below apply only to the regular edition. Progression players should use the [Fix 2 instructions above](#progression-edition).
+Keep these downloads for rollback or an older installation. The repair restores original r067 to Fix 1. To use the new Realm features, choose the [Regular edition above](#regular-edition).
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
-## Downloads
+### Older downloads
 
 | Choose one server download | When to use it |
 | --- | --- |
-| **[Download the full server](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip)** · 215 MiB | First install, missing files or a modified server folder. |
-| **[Repair the original r067 server](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
+| **[Download the earlier Fix 1 server](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip)** · 215 MiB | Rollback to the previous regular build. |
+| **[Repair the original r067 server to Fix 1](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
 
 > **Keep your old folder for your saves.** Both options create a new database and local certificate. Neither imports existing progress. The source ZIPs above are developer archives.
 
@@ -105,7 +136,7 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 
 ## Optional local profile
 
-**Regular edition only.** Progression Fix 2 includes its own tools.
+**Older regular Fix 1 only.** The current Regular and Progression downloads include their own matching tools.
 
 **[Download the local profile add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Local-Profile.zip)** · 125 KiB · test build for r067 Fix 1
 
@@ -120,7 +151,7 @@ For offline use, follow the preparation steps below. After **934/934**, run **St
 
 ## Optional offline mode
 
-**Regular edition only.** Progression Fix 2 includes its own tools.
+**Older regular Fix 1 only.** The current Regular and Progression downloads include their own matching tools.
 
 **[Download the offline add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
 
@@ -141,7 +172,7 @@ The add-on contains file checks and server code. It includes no cached game file
 | `Wrong client version or modified resource` during routing | Check the selected folder and game source. A Steam copy failed the file check even though it displayed the same version number as HoYoPlay. |
 | No request after startup | Confirm that the fixed server is running on the same PC and that you launched the intended private copy. |
 | `200 GET /query_dispatch` only | Check that the window says **r067 fix 1**. The original r067 ZIP could return HTTP 200 with missing version data. |
-| Error **10030** while offline after `/query_gateway` | Use the [offline add-on](#optional-offline-mode) and verify the cache. The normal Fix 1 launcher still checks resources online. |
+| Error **10030** while offline after `/query_gateway` | Run the included **Prepare offline.cmd** and verify the cache. Only legacy regular Fix 1 needs the [offline add-on](#optional-offline-mode). The normal Fix 1 launcher still checks resources online. |
 | `RSA.Decrypt` in `AppLoginByPassword` | Try the [local profile](#optional-local-profile) if you want a fresh save. Keep your original installation for existing progress. |
 | Login fails after the resource check | Confirm the same private client can sign in with your original server configuration. A newly generated configuration failed with the test client. Replacing the three routing files again will not restore your login settings. |
 | `404` under `/Cache/` | Run preparation again. If a file remains absent or differs, keep your backup and report only the failing path. Offline mode never downloads missing files during play. |
