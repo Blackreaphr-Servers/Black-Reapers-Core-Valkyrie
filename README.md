@@ -35,6 +35,8 @@ A local profile starts separately from standard login. If prompted, use dummy te
 
 ## What you can play
 
+**Valkyrie training in both editions** saves the level and EXP from each accepted chip upgrade. You keep the gain after a first clear, a repeat clear or another sign-in. Upgrade before spending more chips. Older saves lack the history needed to restore lost EXP. Opening LTO now loads the shop without the empty catalog warning. Paid checkout stays disabled.
+
 **Progression** begins at level 1. If 1-2 is locked on an older save, replay 1-1 once. Supported direct story rewards pay 3×, including new star Crystals once per star. Chests and separate missions keep their own values. Sign-in pays 280 Crystals daily, 1,400 weekly and 2,800 monthly directly to the balance. Eligible resets occur at 09:00 UTC, on Mondays and on the first of the month. Missed periods do not stack.
 
 - **Phone → Achievements** tracks supported levels, affection, upgrades, equipment, mission claims, clears and combos. Claim the visible step to open the next. The starter stigma set can qualify immediately. Stage event counters begin with Earned. Some legacy events and online goals remain incomplete.
@@ -50,6 +52,8 @@ A local profile starts separately from standard login. If prompted, use dummy te
 **Both editions** include the Expedition level check fix, target fragments on successful supported runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. Four dated Supply banners end December 24, 2026 at 09:00 UTC. Two longer-running entries remain. Paid Top Up, Armada creation and full online features are unavailable.
 
 ## What has been verified
+
+For the Training release we spent two 1,500 EXP chips through the Progression client. We simulated a first clear and a replay on that save between sessions. White Comet reached Lv.17 with 441 EXP after the first clear and Lv.20 with 201 EXP after the replay. The third reopen still showed 201/850 EXP. The shop opened without the reported warning before and after the three restarts. Both packaged servers passed request tests with standard, offline and local-profile libraries, including recovery after an interrupted upgrade.
 
 The isolated Progression client passed three full close-and-reopen cycles with saved rewards. We saw the level 2 to level 3 heart transition in the client using a test save prepared near the threshold. All 12 affection claims and duplicate checks used server requests with standard, offline and local-profile libraries. Regular weekly rewards were checked on a test profile. Future resets and long routes used simulations. A full disconnected campaign, every achievement, Steam and a new-PC sign-in are unverified.
 
