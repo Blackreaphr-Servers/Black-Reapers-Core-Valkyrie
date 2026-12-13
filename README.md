@@ -1,6 +1,8 @@
-# Honkai Impact 3rd | Global 9.1 Americas
+# Black-Reapers Core | Valkyrie
 
-**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
+Unofficial local server for Honkai Impact 3rd · Global 9.1 Americas
+
+**Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
@@ -8,8 +10,8 @@ Fix 1 restores the data missing from the original r067 server. If you see **Conn
 
 | Choose one server download | When to use it |
 | --- | --- |
-| **[Download the full server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip)** · 215 MiB | First install, missing files or a modified server folder. |
-| **[Repair the original r067 server](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
+| **[Download the full server](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-fix1-Windows-x64.zip)** · 215 MiB | First install, missing files or a modified server folder. |
+| **[Repair the original r067 server](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-repair.zip)** · 135 KiB | You still have the original r067 server folder. Allow 1.5 GB of free space. |
 
 > **Keep your old folder for your saves.** Both options create a new database and local certificate. Neither imports existing progress. The source ZIPs above are developer archives.
 
@@ -31,7 +33,7 @@ Wait until the server window says **r067 fix 1** is running on loopback. Leave i
 
 ## Client setup
 
-[Download the client routing kit](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/honkai-impact-3rd-global-9.1-r067-client-mods.zip) · 357 KiB · unchanged from r067
+[Download the client routing kit](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/honkai-impact-3rd-global-9.1-r067-client-mods.zip) · 357 KiB · unchanged from r067
 
 Skip this download if all three routing files already match. The kit checks data from the **HoYoPlay Global 9.1** build. It requires Python 3.10 or newer with the Windows `py` launcher and a separate compatible private client. Steam compatibility is unverified. The downloads do not include the game, a private runtime or certificate trust setup. Routing files alone cannot convert a stock installation.
 
@@ -58,7 +60,7 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 
 ## Optional local profile
 
-**[Download the local profile add-on](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-Fix1-Local-Profile.zip)** · 125 KiB · test build for r067 Fix 1
+**[Download the local profile add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Local-Profile.zip)** · 125 KiB · test build for r067 Fix 1
 
 If sign-in stops at `RSA.Decrypt` in `AppLoginByPassword`, you can try a **new, separate save** on a trusted single-user PC. This mode leaves your regular save in place. It cannot import an existing account. Server tests passed, including a restart into offline mode. **In-game sign-in with this add-on is still unverified.**
 
@@ -71,7 +73,7 @@ For offline use, follow the preparation steps below. After **934/934**, run **St
 
 ## Optional offline mode
 
-**[Download the offline add-on](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
+**[Download the offline add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
 
 The normal server still uses online resources. The add-on saves a checked copy locally and serves it on the same PC. First confirm that you can reach Home with your **local private account**. Never use your real HoYoverse login here.
 
@@ -153,7 +155,7 @@ The r067 assembly passed 101 isolated checks and three copied-profile restarts. 
 
 ## Developer files and integrity
 
-Fix 1 changes the server configuration and startup checks. The r067 source snapshot predates this packaging fix. Use the [release files](https://github.com/Blackreaphr/honkai-impact-3rd-private-server/releases/tag/r067-fix1) for installation.
+Fix 1 changes the server configuration and startup checks. The r067 source snapshot predates this packaging fix. Use the [release files](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1) for installation.
 
 <details>
 <summary>Reviewed source and coverage</summary>
