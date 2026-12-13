@@ -2,13 +2,36 @@
 
 Unofficial local server for Honkai Impact 3rd · Global 9.1 Americas
 
-**[Progression](#progression-edition) · Windows x64 · [r067 Fix 1](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)** · [Local profile](#optional-local-profile) · [Offline mode](#optional-offline-mode) · [Connection help](#connection-help) · [Test results](#test-results)
+**[Progression Fix 2](#progression-edition)** · [Regular r067 Fix 1](#regular-edition) · [Client setup](#client-setup) · [Release files](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-fix1)
 
 ## Progression edition
 
-**[Download Progression for Windows x64](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Black-Reapers-Core-Valkyrie-Progression-r067-Windows-x64.zip)** · 217 MiB · Separate save
+**[Download Progression Fix 2 for Windows x64](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Valkyrie-Progression-r067-Fix2-Windows-x64.zip)** · 217 MiB · Global 9.1 Americas
 
-Start at **level 1 with Kiana** and earn your roster through play and Supply. This edition includes the r067 Fix 1 server. Close the old server, extract the full ZIP to a **new folder** and run **Start server.cmd**. When the server is ready, open your compatible Global 9.1 Americas private client on the same PC. Never use real account credentials.
+**Stuck at “Requires Captain Lv.#1” after 1-1?** The old server missed a victory result from the tutorial. Fix 2 records the win, pays the rewards and opens 1-2. Replay **1-1 once** on the affected save. You can keep your progress.
+
+**Offline setup is included.** The separate regular Fix 1 add-on causes the `server-package.json` error in Progression. Use only the tools inside the Fix 2 ZIP. The older Progression ZIP is kept for rollback.
+
+### Install or recover a save
+
+1. Close the game and stop the server. Back up the entire old folder. Extract Fix 2 into a **new folder**. Keep any edited files in the backup.
+2. For a new save, skip to step 3. For a **Progression** upgrade, copy only the matching save below into the same empty location **before first launch**. Cancel if asked to replace files. Never mix in regular-edition saves, old launchers, edited configs or manifests.
+3. Use the same login mode as before. Start one server, wait for it to be ready, then open your compatible private client. Use local test credentials only.
+
+| Login mode | Save to copy while stopped | Normal launcher | Offline launcher |
+| --- | --- | --- | --- |
+| Standard | `data/progression-mongodb` | `Start server.cmd` | `Start offline.cmd` |
+| Local profile | Entire `local-profile/data` including `profile.id` and `progression-mongodb` | `Start local profile.cmd` | `Start local profile offline.cmd` |
+
+For offline play, run **Prepare offline.cmd** first. Choose **L** and select the old `glb_9.1.0` cache folder, or **D** for a fresh download while online. Use **V** to verify **934/934**. The cache holds game resources. It cannot recover a lost save. See **OFFLINE.txt** and **LOCAL PROFILE.txt** inside the ZIP.
+
+**Verified on the affected test save.** Replaying 1-1 granted 300 Captain EXP, 2,250 Coins and three stars, reached Captain level 8 and loaded the 1-2 tutorial. The clear persisted after a database restart. Standard, local-profile and offline libraries each passed 1,478 server checks. Cache import and verification passed for all 934 files. Full offline gameplay, fresh-PC setup and optional profile sign-in remain unverified.
+
+Progression Fix 2 SHA-256 `acbf763594c4192b46632f4ebab9f33c1ebc3f3b1d72f58533751894bf759b42`
+
+### Progression rewards and story coverage
+
+Start at **level 1 with Kiana** and earn your roster through play and Supply. The game client is separate.
 
 | Crystal grant | Reset at 09:00 UTC | Character pulls at 280 each |
 | --- | --- | ---: |
@@ -22,13 +45,9 @@ Your first login credits **4,480 Crystals** for 16 pulls once Supply opens. Each
 
 **Story coverage** · Simulated wins saved **34 distinct chapter finishes** for server IDs **1–30, 32, 34, 36 and 37**. Most tests started at the last stage with prerequisites met. IDs 31 and 33 share a stage owned by 30. IDs 40, 41 and 43 have partial data. Open-world and Part 2 progression remain incomplete. The included [chapter report](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/blob/main/chapter-coverage.csv) distinguishes menu entries, stage records and saved finishes. Server IDs can differ from chapter titles.
 
-**Testing** · Three live client launches reached the tutorial and closed cleanly with the same starter and balance. Server tests covered the Normal route into chapter 2, claim and restart protection, calendar resets and one- and ten-pull Supply. Both packaged library sets passed 1,459 checks each. Full client playthroughs, a fresh PC and the optional launcher end to end remain unverified.
-
-**Keep saves separate.** Back up the stopped folder. For an RSA login error, follow the included **LOCAL PROFILE.txt** for a second independent save. The repair and separate add-ons below are for regular Fix 1 only. The game client is separate and resources may need internet access.
-
-Progression ZIP SHA-256 `3215f3c569fc748c6bd69392c77ea3bb8c5d1312c9f9ba29a7b656571ea91478`
-
 ## Regular edition
+
+**Regular r067 Fix 1 is unchanged.** The repair and separate add-ons below apply only to the regular edition. Progression players should use the [Fix 2 instructions above](#progression-edition).
 
 Fix 1 restores the data missing from the original r067 server. If you see **Connection Failure** after `200 GET /query_dispatch` and all three client files match, **repair the server and keep your client files**.
 
@@ -86,6 +105,8 @@ The optional Guide helper passed 18 offline checks. You can leave it closed when
 
 ## Optional local profile
 
+**Regular edition only.** Progression Fix 2 includes its own tools.
+
 **[Download the local profile add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Local-Profile.zip)** · 125 KiB · test build for r067 Fix 1
 
 If sign-in stops at `RSA.Decrypt` in `AppLoginByPassword`, you can try a **new, separate save** on a trusted single-user PC. This mode leaves your regular save in place. It cannot import an existing account. Server tests passed, including a restart into offline mode. **In-game sign-in with this add-on is still unverified.**
@@ -98,6 +119,8 @@ If sign-in stops at `RSA.Decrypt` in `AppLoginByPassword`, you can try a **new, 
 For offline use, follow the preparation steps below. After **934/934**, run **Start local profile offline.cmd** to keep this new save. Both local profile launchers use **Q** then Enter to stop. Only run one server at a time.
 
 ## Optional offline mode
+
+**Regular edition only.** Progression Fix 2 includes its own tools.
 
 **[Download the offline add-on](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/download/r067-fix1/Honkai-r067-Fix1-Offline-Addon.zip)** · 263 KiB · requires a working r067 Fix 1 server
 
