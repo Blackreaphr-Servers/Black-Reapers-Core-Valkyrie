@@ -37,7 +37,8 @@ A local profile starts separately from standard login. If prompted, use dummy te
 
 **Progression** begins at level 1. If 1-2 is locked on an older save, replay 1-1 once. Supported direct story rewards pay 3×, including new star Crystals once per star. Chests and separate missions keep their own values. Sign-in pays 280 Crystals daily, 1,400 weekly and 2,800 monthly directly to the balance. Eligible resets occur at 09:00 UTC, on Mondays and on the first of the month. Missed periods do not stack.
 
-- **Phone → Achievements** tracks supported levels, upgrades, equipment, mission claims, clears, combos and more. Claim the visible step to open the next. The starter stigma set can qualify immediately. Stage event counters begin with Earned. Affection, some legacy events and online goals remain incomplete.
+- **Phone → Achievements** tracks supported levels, affection, upgrades, equipment, mission claims, clears and combos. Claim the visible step to open the next. The starter stigma set can qualify immediately. Stage event counters begin with Earned. Some legacy events and online goals remain incomplete.
+- **Affection** has 12 goals. Reach two, three or four hearts with 1, 5, 10 and 15 different owned battlesuits. After a bridge conversation, tap the white bubble to see the bar. The active suit earns 25 points per connected minute at levels 1 and 2, then 30 at level 3. A recorded participant earns 10 per supported story, Expedition, Weekday Materials or Universal Mirage win. The local limit is 1,000 points per suit per day across both sources. It resets at 09:00 UTC. Existing recorded affection counts. The cooldown and battle rules are local approximations.
 - **Phone → Collection** remembers acquired weapons, stigmata and furniture. Some older totals can fall because the previous server assumed full catalogs. Existing inventory, balances and recorded claims stay with the save. Previously sold gear cannot be reconstructed. A few rating thresholds may differ from the client.
 - Server simulations recorded 34 distinct chapter finishes. Most started with prerequisites met. See [chapter coverage](chapter-coverage.csv) for the gaps. Open world, Part 2 and full playthroughs remain incomplete.
 
@@ -50,7 +51,7 @@ A local profile starts separately from standard login. If prompted, use dummy te
 
 ## What has been verified
 
-The isolated Progression client passed three full close-and-reopen cycles with saved rewards. Fresh creation and claim checks used server simulations with standard, offline and local-profile libraries. Regular weekly rewards were checked on a test profile. Future resets and long routes used simulations. A full disconnected campaign, every achievement, Steam and a new-PC sign-in are unverified.
+The isolated Progression client passed three full close-and-reopen cycles with saved rewards. We saw the level 2 to level 3 heart transition in the client using a test save prepared near the threshold. All 12 affection claims and duplicate checks used server requests with standard, offline and local-profile libraries. Regular weekly rewards were checked on a test profile. Future resets and long routes used simulations. A full disconnected campaign, every achievement, Steam and a new-PC sign-in are unverified.
 
 ## Client setup
 
