@@ -2,12 +2,14 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
+**[r067 Forge is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-forge)**. Both editions now include all 588 native Foundry recipes, earned achievements, affection goals, Collection tracking, weekly Elysian Realm and Weekly Quiz. Choose the edition that matches your save.
+
 ## Pick one server
 
 | Edition | Choose it for | Standard save |
 | --- | --- | --- |
-| **[Download Progression](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/latest/download/Valkyrie-Progression-r067-Windows-x64.zip)** | Start at Captain Lv.1, play the story and earn achievements and Collection rewards | `data/progression-mongodb` |
-| **[Download Regular](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/latest/download/Valkyrie-Regular-r067-Windows-x64.zip)** | Keep a Regular save and play Elysian Realm with weekly rewards | `data/mongodb` |
+| **[Download Progression](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/latest/download/Valkyrie-Progression-r067-Windows-x64.zip)** | Start at Captain Lv.1 and play the story with 3× supported story rewards | `data/progression-mongodb` |
+| **[Download Regular](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/latest/download/Valkyrie-Regular-r067-Windows-x64.zip)** | Continue a Regular save with its existing stage progression | `data/mongodb` |
 
 Each ZIP includes the matching server, Activities, offline tools and optional local profile. **One ZIP is enough.** Skip older base files, updates, repair kits, add-ons and GitHub's automatic source downloads. You still need a compatible private client with game assets on the same PC. Use local test credentials only.
 
@@ -32,6 +34,22 @@ Run **Prepare offline.cmd** in the new folder once. Use **L** to import your loc
 ### Optional local profile
 
 A local profile starts separately from standard login. If prompted, use dummy text in both fields. Confirm only your own request in the server console within 18 seconds. See `LOCAL PROFILE.txt` for the approval steps. This mode does not recover an existing standard account. The full client sign-in flow on a new PC is unverified.
+
+## Optional Valkyrie purchases
+
+**Still in testing.** This optional feature passed a live unlock and three restarts on the Test profile. It’s ready to try if you’re comfortable with occasional recognition issues. Normal launchers keep it off.
+
+Run **Valkyrie Get - Experimental.cmd**, select your usual login and resource mode, then open the private game. In **Valkyries**, choose an eligible locked battlesuit and press **Get**. When the source panel is empty, check the name and Crystal cost before confirming. **Back** or **Esc** cancels. Gear is preview only. Existing sources and active featured banners are protected.
+
+The helper uses English Windows text recognition on the connected game window. Tested in English at 16:9. Other layouts may show no offer. Screenshots are processed in memory.
+
+B, A and S ranks cost 500, 1,500 and 2,800 local Crystals respectively. The helper recognizes 27 labels. The number of offers depends on your save and current banners.
+
+## Foundry and Weekly Quiz
+
+**Equip > Foundry** now supports 161 weapon and 427 stigmata recipes, including 115 restored classic recipes. There are 552 distinct outputs. Level, material, prerequisite and crafting limits still apply. Some gear has no native recipe.
+
+**Weekly Quiz** has one rewarded round of ten questions. Eligible Quiz and Memorial Arena payouts give 2.5× Ancient Willpower. Eligible Memorial Arena and Superstring Abyss payouts give 2.5× Ancient Legacy.
 
 ## Equipment upgrades and Dorm expeditions
 
@@ -74,19 +92,24 @@ Other series allow one Quick LITE clear per day. A supported Planeroid refill ad
 
 **Progression** begins at level 1. If 1-2 is locked on an older save, replay 1-1 once. Supported direct story rewards pay 3×, including new star Crystals once per star. Chests and separate missions keep their own values. Sign-in pays 280 Crystals daily, 1,400 weekly and 2,800 monthly directly to the balance. Eligible resets occur at 09:00 UTC, on Mondays and on the first of the month. Missed periods do not stack.
 
+- Server simulations recorded 34 distinct chapter finishes. Most started with prerequisites met. See [chapter coverage](chapter-coverage.csv) for the gaps. Open world, Part 2 and full playthroughs remain incomplete.
+
+**Earned progress in both editions**
+
 - **Phone → Achievements** tracks supported levels, affection, upgrades, equipment, mission claims, clears and combos. Claim the visible step to open the next. The starter stigma set can qualify immediately. Stage event counters begin with Earned. Some legacy events and online goals remain incomplete.
 - **Affection** has 12 goals. Reach two, three or four hearts with 1, 5, 10 and 15 different owned battlesuits. After a bridge conversation, tap the white bubble to see the bar. The active suit earns 25 points per connected minute at levels 1 and 2, then 30 at level 3. A recorded participant earns 10 per supported story, Expedition, Weekday Materials or Universal Mirage win. The local limit is 1,000 points per suit per day across both sources. It resets at 09:00 UTC. Existing recorded affection counts. The cooldown and battle rules are local approximations.
 - **Phone → Collection** remembers acquired weapons, stigmata and furniture. Some older totals can fall because the previous server assumed full catalogs. Existing inventory, balances and recorded claims stay with the save. Previously sold gear cannot be reconstructed. A few rating thresholds may differ from the client.
-- Server simulations recorded 34 distinct chapter finishes. Most started with prerequisites met. See [chapter coverage](chapter-coverage.csv) for the gaps. Open world, Part 2 and full playthroughs remain incomplete.
 
-**Regular** prepares all three Elysian Realm story chapters and starts eligible owned battlesuits at Realm level 1, up to 68. Existing levels and the weekly key carry over. Finish any active run and sign in again if setup is deferred. Captain requirements still apply. Deep Sequence has seven difficulties and a 30-point buff selection.
+**Elysian Realm in both editions** prepares all three Elysian Realm story chapters and starts eligible owned battlesuits at Realm level 1, up to 68. Existing levels and the weekly key carry over. Finish any active run and sign in again if setup is deferred. Captain requirements still apply. Deep Sequence has seven difficulties and a 30-point buff selection.
 
 - Earn nine weekly chests, including **500 Crystals total by 18,000 points** and the final emblem at 20,000. Claim before Monday 04:00 server time (09:00 UTC). The next week opens at 10:00 (15:00 UTC).
-- Older dates may appear after December 28, 2026. The server tracks the actual week using three rotating schedules. The earned progression system above belongs to Progression.
+- Older dates may appear after December 28, 2026. The server tracks the actual week using three rotating schedules.
 
 **Both editions** include the Expedition level check fix, estimated fragment rolls on repeat runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Forge** passed three full client restarts on the same Progression Test profile using the packaged offline server and 934 verified resources. Wings of Panacea unlocked immediately and retained its starter weapon and a single 2,800-Crystal charge. The helper also showed an insufficient balance for a second suit and cancelled with Escape. Both ZIPs passed server checks with standard, offline and local-profile libraries. The weekly reset and reward checks used simulated scores and dates. Fresh-PC setup, every Get label and a full disconnected campaign remain unverified.
 
 **Harvest** passed three full client restarts on the same Progression build. A 40-minute White Comet Act 1 expedition started on the previous release reached its original deadline without changing the clock or timer. The game enabled Claim automatically. The player kept all three items after restarting. On the test save, we added a prior three-star record for Battlesuit Training 1 to check Quick LITE. The in-game sweep spent 10 Stamina, paid 1,452 Coins and saved both stacks of EXP chips. Checks at Captain levels 14 through 88 used separate test profiles. We tested daily and weekly boundaries with simulated dates. Both ZIPs passed farming, dispatch and EXP checks with standard, offline and local-profile libraries. In 12,000 simulated runs per act using the Regular offline package, the local guarantee raised overall fragment rates to about 48% on White Comet Act 1 and 60% on Act 4. These numbers describe the local model.
 
