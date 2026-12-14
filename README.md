@@ -33,6 +33,18 @@ Run **Prepare offline.cmd** in the new folder once. Use **L** to import your loc
 
 A local profile starts separately from standard login. If prompted, use dummy text in both fields. Confirm only your own request in the server console within 18 seconds. See `LOCAL PROFILE.txt` for the approval steps. This mode does not recover an existing standard account. The full client sign-in flow on a new PC is unverified.
 
+## Weekly rewards, solo Armada and Supply Archive
+
+**Weekly supplies** arrive in Mailbox. Claim 330 B-Chips for supported LTO bundles and 400 Ranger Creds for the Armada Terminal before Monday 09:00 UTC. Missed weeks do not stack. Paid Top Up stays disabled.
+
+**Hyperion** is a free, solo Armada from Captain Lv.17. Open Armada > Contributions for the starting 20,000 Coins. Supported Expedition and Weekday Materials wins in both editions and supported story wins in Progression earn 500 contribution each, up to 5,000 per week. Claim 25, 30 and 35 Ranger Creds at 1,200, 2,500 and 3,700 points, then 25 Crystals at 5,000. The week resets Monday 09:00 UTC. The roster and Armada Shop are available. Online members, commissions, donations, construction and management are unavailable.
+
+**Supply Archive** is optional. Open Mailbox > Supply Archive, tap **Save**, then leave and reopen Mailbox. Browse 36 dated panel records from the client and 41 classic S-rank choices. Records with unknown rewards are for reference. These playable reruns use local pools and odds. They do not reproduce the original events.
+
+- At Lv.15 or above, save one suit's letter to feature it in Ascension Supply. Check the suit name in Mailbox before spending. The client still shows standard event text about prices and resets. Paid checkout stays off. Renewing an archived banner keeps your counter. A pull costs 280 Crystals or one Ascension ticket. Each suit keeps its own progress toward the 90-pull guarantee. No event milestones. Tap **Saved** on that suit to return to the schedule.
+- Save **Keep December Supply** to keep the four December banners after December 24, 2026 at 09:00 UTC. A classic selection takes priority over the scheduled character. The archive timer renews each Monday without clearing progress. The regular schedule stays active until you opt in.
+- Tap **Saved** on the archive guide to hide the list. Reopen Mailbox to refresh it. Your active selections stay available.
+
 ## What you can play
 
 **Valkyrie training in both editions** saves the level and EXP from each accepted chip upgrade. You keep the gain after a first clear, a repeat clear or another sign-in. Upgrade before spending more chips. Older saves lack the history needed to restore lost EXP. Opening LTO now loads the shop without the empty catalog warning. Paid checkout stays disabled.
@@ -49,9 +61,11 @@ A local profile starts separately from standard login. If prompted, use dummy te
 - Earn nine weekly chests, including **500 Crystals total by 18,000 points** and the final emblem at 20,000. Claim before Monday 04:00 server time (09:00 UTC). The next week opens at 10:00 (15:00 UTC).
 - Older dates may appear after December 28, 2026. The server tracks the actual week using three rotating schedules. The earned progression system above belongs to Progression.
 
-**Both editions** include the Expedition level check fix, target fragments on successful supported runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. Four dated Supply banners end December 24, 2026 at 09:00 UTC. Two longer-running entries remain. Paid Top Up, Armada creation and full online features are unavailable.
+**Both editions** include the Expedition level check fix, target fragments on successful supported runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Fleet** passed three complete Progression client restarts. The test Captain kept the 20,000-Coin claim and the selected suit with 89 pulls left. Three simulated story replays produced 1,500 contribution and unlocked a 25-Cred reward claimed in-game. Both ZIPs passed server checks using standard, offline and local-profile libraries, including reward recovery, all 41 selections and the original calendar. Argent Knight was checked visually. Other artwork can vary, and four entries use a general Supply image.
 
 For the Training release we spent two 1,500 EXP chips through the Progression client. We simulated a first clear and a replay on that save between sessions. White Comet reached Lv.17 with 441 EXP after the first clear and Lv.20 with 201 EXP after the replay. The third reopen still showed 201/850 EXP. The shop opened without the reported warning before and after the three restarts. Both packaged servers passed request tests with standard, offline and local-profile libraries, including recovery after an interrupted upgrade.
 
