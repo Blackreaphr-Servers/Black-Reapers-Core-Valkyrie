@@ -33,6 +33,14 @@ Run **Prepare offline.cmd** in the new folder once. Use **L** to import your loc
 
 A local profile starts separately from standard login. If prompted, use dummy text in both fields. Confirm only your own request in the server console within 18 seconds. See `LOCAL PROFILE.txt` for the approval steps. This mode does not recover an existing standard account. The full client sign-in flow on a new PC is unverified.
 
+## Equipment upgrades and Dorm expeditions
+
+Open **Equip** and select a weapon or stigma. Use **Enhance Now** with EXP materials to reach its current level cap. Choose **Upgrade Now** with the listed materials and Coins to unlock the next tier. The same item keeps its level, lock, affixes and equipment slot. **Quick Upgrade** combines enhancement and evolution for the selected tier. Check the material and Coin totals before confirming.
+
+**Dorm > Expeditions** shows Possible Drops for all 125 listed stages. In Progression, clear a stage with three stars first. Choose **Start > Quick Dispatch > Confirm** to assign an eligible team. Confirming spends Stamina and one attempt shared with manual play. You can close the game during the timer. Return to Expeditions to collect the rewards once the timer ends.
+
+White Comet Act 1 takes 40 minutes and 12 Stamina. It awards Fluid Alloy, a Basic Enhancement Cube and a White Comet fragment, plus Coins and Captain EXP up to the level cap. The local server uses fixed rewards. Secondary drops are incomplete on some stages, and official drop rates are unknown.
+
 ## Weekly rewards, solo Armada and Supply Archive
 
 **Weekly supplies** arrive in Mailbox. Claim 330 B-Chips for supported LTO bundles and 400 Ranger Creds for the Armada Terminal before Monday 09:00 UTC. Missed weeks do not stack. Paid Top Up stays disabled.
@@ -64,6 +72,8 @@ A local profile starts separately from standard login. If prompted, use dummy te
 **Both editions** include the Expedition level check fix, target fragments on successful supported runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Dispatch** passed three full client restarts on the same Progression build. The equipped two-star item stayed at Lv.10/15. A second item reached Lv.10/10 with Quick Upgrade. White Comet Act 1 retained its team and timer. We simulated the remaining wait on the test save, then claimed all three listed drops in the game. The next restart kept the rewards and the second dispatch in progress.
 
 **Fleet** passed three complete Progression client restarts. The test Captain kept the 20,000-Coin claim and the selected suit with 89 pulls left. Three simulated story replays produced 1,500 contribution and unlocked a 25-Cred reward claimed in-game. Both ZIPs passed server checks using standard, offline and local-profile libraries, including reward recovery, all 41 selections and the original calendar. Argent Knight was checked visually. Other artwork can vary, and four entries use a general Supply image.
 
