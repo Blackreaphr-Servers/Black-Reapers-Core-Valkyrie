@@ -2,7 +2,7 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
-**[r067 Recall is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-recall)**. Both editions restore the Skip button for both opening conversations in cleared 3-1 and show Going Deeper progress before you claim the earlier Stamina reward. Includes the Battle Pass, story drop, Supply artwork and Dorm fixes. Choose the edition that matches your save.
+**[r067 Pulse is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-pulse)**. Both editions now pay daily, weekly and monthly Crystals and B-Chips. BP Shops opens Reserve Works, and Captain level milestones no longer show negative percentages. See [the 3-1 workaround](#battle-pass-and-story-replay) if a movie prompt stays on screen. Choose the edition that matches your save.
 
 ## Pick one server
 
@@ -78,13 +78,29 @@ Other series allow one Quick LITE clear per day. A supported Planeroid refill ad
 
 Open **Missions > Rewards > Upgrade** from Captain Lv. 20 during the active local season. Knight costs 600 B-Chips. Paladin costs 1,280 directly or 680 after Knight, includes Knight and adds 30 BP levels up to the cap. Level one and catch-up rewards for previously claimed levels come with the upgrade. Use Quick Claim for newly reached levels. The server rejects duplicate purchases and downgrades.
 
+**Missions > BP Shops > Reserve Works** now opens during the season at Captain Lv.20, including on the free track. The empty page and broken countdown are gone. The rank-up stamp costs 3 Crystallum, each of 10 weapons costs 10, and each of 21 stigmata costs 8. Existing purchase limits still apply. The server uses the previous shop route outside the season.
+
+**Captain level achievements** appear at 100% once you reach the level and claim the previous tier. This removes the negative previews. The visible total can grow as you collect rewards.
+
 Seven **Stamina achievements** count the listed cost of new story and supported farming wins, even on free runs. Quick LITE and Dorm expedition dispatches count the amount charged. From zero, one successful 3-1 run adds 8 points. Open Captain → Achievements → Captain to see Nothing Great at 8% and Going Deeper at 4%. Claim rewards in order. Recorded totals and claimed tiers carry forward. Unrecorded runs cannot be reconstructed.
 
-**Story replay** remembers completed dialogue guides per profile. If you already cleared 3-1 (Gem of Desire), you can skip both Himeko’s and Theresa’s calls on your first replay after sign-in. Click Skip or press U, then confirm. Opening chapters in Regular does not mark their dialogue as watched.
+**Story replay** remembers completed dialogue guides per profile. Clearing 3-1 enables Skip on Himeko’s and Theresa’s opening calls on the first replay after login. Opening chapters in Regular does not mark their dialogue as watched.
 
-## Weekly rewards, solo Armada and Supply Archive
+**3-1, Gem of Desire** still has a keyboard issue. Click **Skip** and **Confirm** with the mouse on the opening movie or let it finish. You can then use U and I on the first two calls during replay. If an extra question appears over gameplay, choose **Cancel**. Later conversations may still lack Skip.
 
-**Weekly supplies** arrive in Mailbox. Claim 330 B-Chips for Battle Pass upgrades or supported LTO bundles and 400 Ranger Creds for the Armada Terminal before Monday 09:00 UTC. Missed weeks do not stack. Paid Top Up stays disabled.
+## Sign-in rewards, solo Armada and Supply Archive
+
+**Both editions** now grant the same allowances. Regular previously missed the sign-in Crystals.
+
+| Period | Crystals | B-Chips |
+| --- | ---: | ---: |
+| Daily | 280 | 50 |
+| Weekly | 1,400 | 330 |
+| Monthly | 2,800 | 600 |
+
+All Crystals go straight to your wallet, along with the daily and monthly B-Chips. Claim **Mailbox > Weekly supplies** for the 330 B-Chips and 400 Ranger Creds. Check both balances in LTO. Resets occur at 09:00 UTC each day, on Monday and on the first of the month. Missed periods do not stack. Previous claims carry over.
+
+If all three periods are due, an empty wallet gets **4,480 Crystals and 650 B-Chips** on login, then **980 B-Chips** after Mail. Knight leaves 380. Six more daily credits cover the 680-chip upgrade to Paladin. Paid Top Up stays disabled.
 
 **Hyperion** is a free, solo Armada from Captain Lv.17. Open Armada > Contributions for the starting 20,000 Coins. Supported Expedition and Weekday Materials wins in both editions and supported story wins in Progression earn 500 contribution each, up to 5,000 per week. Claim 25, 30 and 35 Ranger Creds at 1,200, 2,500 and 3,700 points, then 25 Crystals at 5,000. The week resets Monday 09:00 UTC. The roster and Armada Shop are available. Online members, commissions, donations, construction and management are unavailable.
 
@@ -98,7 +114,7 @@ Seven **Stamina achievements** count the listed cost of new story and supported 
 
 **Valkyrie training in both editions** saves the level and EXP from each accepted chip upgrade. You keep the gain after a first clear, a repeat clear or another sign-in. Upgrade before spending more chips. Older saves lack the history needed to restore lost EXP. Opening LTO now loads the shop without the empty catalog warning. Paid checkout stays disabled.
 
-**Progression** begins at level 1. If 1-2 is locked on an older save, replay 1-1 once. Supported direct story rewards pay 3×, including new star Crystals once per star. Chests and separate missions keep their own values. Sign-in pays 280 Crystals daily, 1,400 weekly and 2,800 monthly directly to the balance. Eligible resets occur at 09:00 UTC, on Mondays and on the first of the month. Missed periods do not stack.
+**Progression** begins at level 1. If 1-2 is locked on an older save, replay 1-1 once. Supported direct story rewards pay 3×, including new star Crystals once per star. Chests and separate missions keep their own values.
 
 - Server simulations recorded 34 distinct chapter finishes. Most started with prerequisites met. See [chapter coverage](chapter-coverage.csv) for the gaps. Open world, Part 2 and full playthroughs remain incomplete.
 
@@ -121,7 +137,9 @@ Seven **Stamina achievements** count the listed cost of new story and supported 
 
 ## What has been verified
 
-**Recall** passed three full Progression restarts. Both 3-1 calls offered Skip after login on the first and third runs. The second run showed 4% on Going Deeper with an eight-point Test counter. Separate server checks verified a win from zero, reload, duplicate protection and reward order in both editions and both modes. The live test reached gameplay without completing the full battle. One keyboard run left an extra cutscene prompt. Cancel returned to play. Some pending Captain level milestones still show a negative percentage.
+**Pulse** passed three full restarts on the same Progression Test installation. The shop kept one stamp, the 1/5 purchase count and the correct Crystallum balance. The claimed weekly mail, both wallets, level 32 BP and Captain rewards persisted. Both ZIPs passed offline and local-profile server tests, including Knight and Paladin activation from earned chips, shop purchases, duplicate checks and simulated day, week and month boundaries. Clean-PC installation remains untested.
+
+**Recall** restored the first two 3-1 calls and verified Going Deeper at 4% after eight Stamina. The opening movie workaround and remaining limits are described above.
 
 **Replay** previously passed three full Progression restarts. The test save kept Knight and Paladin, BP level 32, the next reward at level 33 and the same balances.
 
