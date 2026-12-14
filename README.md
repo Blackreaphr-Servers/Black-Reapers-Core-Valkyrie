@@ -2,7 +2,7 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
-**[r067 Replay is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-replay)**. Both editions include Battle Pass upgrades, Stamina achievement credit and saved story replay history, plus the story drops, Supply artwork and Dorm fixes from Restore. Choose the edition that matches your save.
+**[r067 Recall is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-recall)**. Both editions restore the Skip button for both opening conversations in cleared 3-1 and show Going Deeper progress before you claim the earlier Stamina reward. Includes the Battle Pass, story drop, Supply artwork and Dorm fixes. Choose the edition that matches your save.
 
 ## Pick one server
 
@@ -78,9 +78,9 @@ Other series allow one Quick LITE clear per day. A supported Planeroid refill ad
 
 Open **Missions > Rewards > Upgrade** from Captain Lv. 20 during the active local season. Knight costs 600 B-Chips. Paladin costs 1,280 directly or 680 after Knight, includes Knight and adds 30 BP levels up to the cap. Level one and catch-up rewards for previously claimed levels come with the upgrade. Use Quick Claim for newly reached levels. The server rejects duplicate purchases and downgrades.
 
-Seven **Stamina achievements** now count the listed cost of new story and supported farming wins, even when the run is free. Quick LITE and Dorm expedition dispatches count the amount charged. There is no backfill for earlier activity.
+Seven **Stamina achievements** count the listed cost of new story and supported farming wins, even on free runs. Quick LITE and Dorm expedition dispatches count the amount charged. From zero, one successful 3-1 run adds 8 points. Open Captain → Achievements → Captain to see Nothing Great at 8% and Going Deeper at 4%. Claim rewards in order. Recorded totals and claimed tiers carry forward. Unrecorded runs cannot be reconstructed.
 
-**Story replay** restores linked plot history and saved stage data for previously cleared stages. Opening chapters in Regular does not mark their dialogue as seen. Some Skip controls depend on the client.
+**Story replay** remembers completed dialogue guides per profile. If you already cleared 3-1 (Gem of Desire), you can skip both Himeko’s and Theresa’s calls on your first replay after sign-in. Click Skip or press U, then confirm. Opening chapters in Regular does not mark their dialogue as watched.
 
 ## Weekly rewards, solo Armada and Supply Archive
 
@@ -121,7 +121,9 @@ Seven **Stamina achievements** now count the listed cost of new story and suppor
 
 ## What has been verified
 
-**Replay** passed three full Progression restarts. The test save kept Knight and Paladin, BP level 32, the next reward at level 33 and the same balances. Both ZIPs passed automated story, Dorm, Battle Pass and Stamina checks with standard offline and local-profile dependencies. The server restored the 3-1 plot on a simulated login. The Murata/Kiana Skip control still needs an in-game retest.
+**Recall** passed three full Progression restarts. Both 3-1 calls offered Skip after login on the first and third runs. The second run showed 4% on Going Deeper with an eight-point Test counter. Separate server checks verified a win from zero, reload, duplicate protection and reward order in both editions and both modes. The live test reached gameplay without completing the full battle. One keyboard run left an extra cutscene prompt. Cancel returned to play. Some pending Captain level milestones still show a negative percentage.
+
+**Replay** previously passed three full Progression restarts. The test save kept Knight and Paladin, BP level 32, the next reward at level 33 and the same balances.
 
 **Restore** passed three full Progression client and server restarts on one isolated save. An overnight job paid once. Two simultaneous Quick Dispatch jobs kept their teams and countdowns, and Onigiri regenerated. Both ZIPs passed server checks for story settlement, Dorm, expeditions, materials and weekly Realm. Regular was tested through server checks. Both offline launch paths served all eight additional Supply images with verified hashes.
 
