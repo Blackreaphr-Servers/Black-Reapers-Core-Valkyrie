@@ -39,7 +39,22 @@ Open **Equip** and select a weapon or stigma. Use **Enhance Now** with EXP mater
 
 **Dorm > Expeditions** shows Possible Drops for all 125 listed stages. In Progression, clear a stage with three stars first. Choose **Start > Quick Dispatch > Confirm** to assign an eligible team. Confirming spends Stamina and one attempt shared with manual play. You can close the game during the timer. Return to Expeditions to collect the rewards once the timer ends.
 
-White Comet Act 1 takes 40 minutes and 12 Stamina. It awards Fluid Alloy, a Basic Enhancement Cube and a White Comet fragment, plus Coins and Captain EXP up to the level cap. The local server uses fixed rewards. Secondary drops are incomplete on some stages, and official drop rates are unknown.
+White Comet Act 1 takes 40 minutes and 12 Stamina. Its possible rewards include Fluid Alloy, Basic Enhancement Cubes and a White Comet fragment. Jobs started on Dispatch keep their original rewards. New jobs save their rolls when you send the team.
+
+**How drops work here**. The Expedition lists use Global 9.1 data and in-game comparisons. A first clear of a fragment stage guarantees its fragment. Repeat runs have a one-in-three base fragment roll. A battlesuit fragment is guaranteed by the second or third run, depending on that act's attempt limit. Misses carry over to the next day for the same act. ELF fragments have no such guarantee on repeats. These are local estimates. Exact live-server probabilities, some secondary items and quantities remain unconfirmed.
+
+## Material farming
+
+Go to **Attack > Start > Material Expedition**. In Progression, earn three stars on a stage to use Quick LITE. It spends the listed Stamina and an entry for each clear. Eligible stages refresh at 09:00 UTC daily.
+
+| Activity | Captain level | What to expect |
+| --- | --- | --- |
+| Weekday Materials | 15 | One daily entry for upgrade materials and Coins. Higher stages unlock at 30, 45 and 60. |
+| Training | 15 | Equipment EXP on Mon, Wed, Fri and Sat. Battlesuit EXP on Tue, Thu and Sun. Higher stages unlock at 40 and 70. |
+| Time Works | 40 | Asterite. 20 entries per week, up to three Quick LITE clears each day. Resets Monday at 09:00 UTC. |
+| Drift World | 50 | Simple through Lv.79 and Hard from Lv.80. One entry per day with one Advanced Skill Material in this version. |
+
+Other series allow one Quick LITE clear per day. A supported Planeroid refill adds an entry after you use the last one. It does not restore Quick LITE. A separate Booster clear consumes a Booster, an entry and Stamina.
 
 ## Weekly rewards, solo Armada and Supply Archive
 
@@ -69,9 +84,11 @@ White Comet Act 1 takes 40 minutes and 12 Stamina. It awards Fluid Alloy, a Basi
 - Earn nine weekly chests, including **500 Crystals total by 18,000 points** and the final emblem at 20,000. Claim before Monday 04:00 server time (09:00 UTC). The next week opens at 10:00 (15:00 UTC).
 - Older dates may appear after December 28, 2026. The server tracks the actual week using three rotating schedules. The earned progression system above belongs to Progression.
 
-**Both editions** include the Expedition level check fix, target fragments on successful supported runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
+**Both editions** include the Expedition level check fix, estimated fragment rolls on repeat runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Harvest** passed three full client restarts on the same Progression build. A 40-minute White Comet Act 1 expedition started on the previous release reached its original deadline without changing the clock or timer. The game enabled Claim automatically. The player kept all three items after restarting. On the test save, we added a prior three-star record for Battlesuit Training 1 to check Quick LITE. The in-game sweep spent 10 Stamina, paid 1,452 Coins and saved both stacks of EXP chips. Checks at Captain levels 14 through 88 used separate test profiles. We tested daily and weekly boundaries with simulated dates. Both ZIPs passed farming, dispatch and EXP checks with standard, offline and local-profile libraries. In 12,000 simulated runs per act using the Regular offline package, the local guarantee raised overall fragment rates to about 48% on White Comet Act 1 and 60% on Act 4. These numbers describe the local model.
 
 **Dispatch** passed three full client restarts on the same Progression build. The equipped two-star item stayed at Lv.10/15. A second item reached Lv.10/10 with Quick Upgrade. White Comet Act 1 retained its team and timer. We simulated the remaining wait on the test save, then claimed all three listed drops in the game. The next restart kept the rewards and the second dispatch in progress.
 
