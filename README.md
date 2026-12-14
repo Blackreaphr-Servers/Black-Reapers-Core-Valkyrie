@@ -2,7 +2,7 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
-**[r067 Forge is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-forge)**. Both editions now include all 588 native Foundry recipes, earned achievements, affection goals, Collection tracking, weekly Elysian Realm and Weekly Quiz. Choose the edition that matches your save.
+**[r067 Restore is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-restore)**. Both editions now include all 588 native Foundry recipes, earned achievements, affection goals, Collection tracking, weekly Elysian Realm and Weekly Quiz. Choose the edition that matches your save.
 
 ## Pick one server
 
@@ -29,7 +29,7 @@ Each ZIP includes the matching server, Activities, offline tools and optional lo
 
 ### Offline play
 
-Run **Prepare offline.cmd** in the new folder once. Use **L** to import your local 9.1 cache or **D** for a one-time online download. Allow 1 GB. Use **V** to verify **934/934**. See `OFFLINE.txt`. Switching to the corresponding offline launcher keeps your save. Missing resources can block stages. Guides and videos still need internet.
+Run **Prepare offline.cmd** in the new folder once. Use **L** to import your local 9.1 cache or **D** for a one-time online download. Allow 1 GB. Use **V** to verify **942/942**. If Supply artwork stays on Loading, use **D** once while online to retrieve the eight additional image files, then verify again. See `OFFLINE.txt`. Switching to the corresponding offline launcher keeps your save. Missing resources can block stages. Guides and videos still need internet.
 
 ### Optional local profile
 
@@ -105,9 +105,15 @@ Other series allow one Quick LITE clear per day. A supported Planeroid refill ad
 - Earn nine weekly chests, including **500 Crystals total by 18,000 points** and the final emblem at 20,000. Claim before Monday 04:00 server time (09:00 UTC). The next week opens at 10:00 (15:00 UTC).
 - Older dates may appear after December 28, 2026. The server tracks the actual week using three rotating schedules.
 
+**Story rewards.** Both editions use the same lookup for Possible Drops and win payouts. Some stages have only Coins confirmed. Progression pays 3× on supported Coins and stackable materials. Regular pays 1× and keeps chapters open. Equipment drops award one piece. Highlighted items use a local rule where the original odds are missing. Stages without configured rewards can still show an empty panel.
+
+**Dorm.** Completed errands stay claimable across login. Quick Dispatch uses separate available workers for simultaneous jobs. Level 1 recovers 11 Onigiri per hour, including partial hours. Rooms, resident assignments, furniture quantities and refunds now persist immediately. Older unlocks and custom names are retained. Memoir progress uses local rank and collection rules. Some errand names and traits differ from the client. Higher tiers, ELF dispatch and online visits or likes remain unsupported.
+
 **Both editions** include the Expedition level check fix, estimated fragment rolls on repeat runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Restore** passed three full Progression client and server restarts on one isolated save. An overnight job paid once. Two simultaneous Quick Dispatch jobs kept their teams and countdowns, and Onigiri regenerated. Both ZIPs passed server checks for story settlement, Dorm, expeditions, materials and weekly Realm. Regular was tested through server checks. Both offline launch paths served all eight additional Supply images with verified hashes.
 
 **Forge** passed three full client restarts on the same Progression Test profile using the packaged offline server and 934 verified resources. Wings of Panacea unlocked immediately and retained its starter weapon and a single 2,800-Crystal charge. The helper also showed an insufficient balance for a second suit and cancelled with Escape. Both ZIPs passed server checks with standard, offline and local-profile libraries. The weekly reset and reward checks used simulated scores and dates. Fresh-PC setup, every Get label and a full disconnected campaign remain unverified.
 
