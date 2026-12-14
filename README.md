@@ -2,7 +2,11 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
-**[r067 Pulse is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-pulse)**. Both editions now pay daily, weekly and monthly Crystals and B-Chips. BP Shops opens Reserve Works, and Captain level milestones no longer show negative percentages. See [the 3-1 workaround](#battle-pass-and-story-replay) if a movie prompt stays on screen. Choose the edition that matches your save.
+**[r067 Expeditions is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-expeditions)** for both editions. Quick Dispatch now lets a different team run the same act while attempts remain. The Ongoing row shows your active team. Use the Ready row for another attempt or switch acts with the arrows.
+
+**Empty Materials tab in Progression?** Go to **Attack > Start > Material Expedition > Expedition** and earn three stars on a Materials stage. BEFALL Weapons Act 1 unlocks Alloy Weapon Option in Dorm > Expeditions > Materials. That clear spends the daily attempt, which resets at 09:00 UTC. White Comet unlocks Fragments only.
+
+Both editions include the Pulse sign-in rewards, BP Shops and Captain milestone fixes. See [the 3-1 workaround](#battle-pass-and-story-replay) if a movie prompt stays on screen. Choose the edition that matches your save.
 
 ## Pick one server
 
