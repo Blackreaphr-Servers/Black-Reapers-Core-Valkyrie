@@ -2,7 +2,7 @@
 
 Unofficial local server for **Honkai Impact 3rd · Global 9.1 Americas · Windows x64**
 
-**[r067 Restore is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-restore)**. Both editions now include all 588 native Foundry recipes, earned achievements, affection goals, Collection tracking, weekly Elysian Realm and Weekly Quiz. Choose the edition that matches your save.
+**[r067 Replay is available](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Valkyrie/releases/tag/r067-replay)**. Both editions include Battle Pass upgrades, Stamina achievement credit and saved story replay history, plus the story drops, Supply artwork and Dorm fixes from Restore. Choose the edition that matches your save.
 
 ## Pick one server
 
@@ -74,9 +74,17 @@ Go to **Attack > Start > Material Expedition**. In Progression, earn three stars
 
 Other series allow one Quick LITE clear per day. A supported Planeroid refill adds an entry after you use the last one. It does not restore Quick LITE. A separate Booster clear consumes a Booster, an entry and Stamina.
 
+## Battle Pass and story replay
+
+Open **Missions > Rewards > Upgrade** from Captain Lv. 20 during the active local season. Knight costs 600 B-Chips. Paladin costs 1,280 directly or 680 after Knight, includes Knight and adds 30 BP levels up to the cap. Level one and catch-up rewards for previously claimed levels come with the upgrade. Use Quick Claim for newly reached levels. The server rejects duplicate purchases and downgrades.
+
+Seven **Stamina achievements** now count the listed cost of new story and supported farming wins, even when the run is free. Quick LITE and Dorm expedition dispatches count the amount charged. There is no backfill for earlier activity.
+
+**Story replay** restores linked plot history and saved stage data for previously cleared stages. Opening chapters in Regular does not mark their dialogue as seen. Some Skip controls depend on the client.
+
 ## Weekly rewards, solo Armada and Supply Archive
 
-**Weekly supplies** arrive in Mailbox. Claim 330 B-Chips for supported LTO bundles and 400 Ranger Creds for the Armada Terminal before Monday 09:00 UTC. Missed weeks do not stack. Paid Top Up stays disabled.
+**Weekly supplies** arrive in Mailbox. Claim 330 B-Chips for Battle Pass upgrades or supported LTO bundles and 400 Ranger Creds for the Armada Terminal before Monday 09:00 UTC. Missed weeks do not stack. Paid Top Up stays disabled.
 
 **Hyperion** is a free, solo Armada from Captain Lv.17. Open Armada > Contributions for the starting 20,000 Coins. Supported Expedition and Weekday Materials wins in both editions and supported story wins in Progression earn 500 contribution each, up to 5,000 per week. Claim 25, 30 and 35 Ranger Creds at 1,200, 2,500 and 3,700 points, then 25 Crystals at 5,000. The week resets Monday 09:00 UTC. The roster and Armada Shop are available. Online members, commissions, donations, construction and management are unavailable.
 
@@ -112,6 +120,8 @@ Other series allow one Quick LITE clear per day. A supported Planeroid refill ad
 **Both editions** include the Expedition level check fix, estimated fragment rolls on repeat runs, Weekday Materials attempts, the 1,000-point weekly BP Chest during the configured pass, starter Dorm Errands from Lv.20 and a local play guide in Mail. See the packaged README for limits and reset details. The default Supply calendar has four banners that expire December 24, 2026 at 09:00 UTC and two longer-running entries. You can keep the four expiring banners through the optional archive above.
 
 ## What has been verified
+
+**Replay** passed three full Progression restarts. The test save kept Knight and Paladin, BP level 32, the next reward at level 33 and the same balances. Both ZIPs passed automated story, Dorm, Battle Pass and Stamina checks with standard offline and local-profile dependencies. The server restored the 3-1 plot on a simulated login. The Murata/Kiana Skip control still needs an in-game retest.
 
 **Restore** passed three full Progression client and server restarts on one isolated save. An overnight job paid once. Two simultaneous Quick Dispatch jobs kept their teams and countdowns, and Onigiri regenerated. Both ZIPs passed server checks for story settlement, Dorm, expeditions, materials and weekly Realm. Regular was tested through server checks. Both offline launch paths served all eight additional Supply images with verified hashes.
 
